@@ -1461,6 +1461,72 @@ a {
 
 
 /* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width: 480px) {
+
+    .section {
+
+        padding: 80px 20px;
+
+    }
+
+
+    .hero-photo {
+
+        height: 64vh;
+
+        min-height: 450px;
+
+    }
+
+
+    .hero-bottom {
+
+        min-height: 300px;
+
+    }
+
+
+    .countdown-content {
+
+        bottom: 50px;
+
+    }
+
+
+    .countdown {
+
+        gap: 4px;
+
+    }
+
+
+    .time-box span {
+
+        font-size: 2rem;
+
+    }
+
+
+    .time-box small {
+
+        font-size: .42rem;
+
+    }
+
+
+    .rsvp-card {
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+    }
+
+}
+/* ==================================================
    FOTOGRAFÍAS DE LA INVITACIÓN
 ================================================== */
 
@@ -1709,32 +1775,29 @@ html.scroll-locked {
     overflow-wrap: anywhere;
 }
 
-/* AJUSTES DE PORTADA PARA CELULAR */
-@media (max-width: 480px) {
+/* ==================================================
+   PORTADA RESPONSIVE
+   Una sola configuración móvil para evitar reglas contradictorias
+================================================== */
 
-    .section {
-        padding: 80px 20px;
-    }
-
+@media (max-width: 767px) and (orientation: portrait) {
     .hero {
-        display: flex;
-        flex-direction: column;
         height: auto;
         min-height: 100svh;
+        display: flex;
+        flex-direction: column;
     }
 
     .hero-photo {
         width: 100%;
-        height: 85svh;
-        min-height: 500px;
-        flex: 0 0 85svh;
+        height: 68svh;
+        min-height: 420px;
+        flex: 0 0 68svh;
         position: relative;
         overflow: hidden;
     }
 
     .hero-image {
-        position: absolute;
-        inset: 0;
         width: 100%;
         height: 100%;
         object-fit: cover;
@@ -1742,9 +1805,9 @@ html.scroll-locked {
     }
 
     .hero-bottom {
-        min-height: 300px;
-        flex: 0 0 auto;
-        padding: 16px 18px max(16px, env(safe-area-inset-bottom));
+        min-height: 0;
+        flex: 1 0 auto;
+        padding: 24px 18px max(24px, env(safe-area-inset-bottom));
     }
 
     .hero-bottom .eyebrow {
@@ -1779,45 +1842,24 @@ html.scroll-locked {
         width: 44px;
         height: 44px;
     }
-
-    .countdown-content {
-        bottom: 50px;
-    }
-
-    .countdown {
-        gap: 4px;
-    }
-
-    .time-box span {
-        font-size: 2rem;
-    }
-
-    .time-box small {
-        font-size: .42rem;
-    }
-
-    .rsvp-card {
-        padding-left: 20px;
-        padding-right: 20px;
-    }
-
-    .countdown-image {
-        object-position: 65% 180%;
-    }
 }
 
-/* AJUSTE PARA CELULARES EN HORIZONTAL */
-@media (max-width: 768px) and (max-height: 600px) {
+/* En teléfonos apaisados, se reduce la foto para conservar visible el botón. */
+@media (max-width: 767px) and (orientation: landscape) and (max-height: 600px) {
+    .hero {
+        height: auto;
+        min-height: 100svh;
+    }
 
     .hero-photo {
-        height: 32svh;
-        min-height: 150px;
-        flex-basis: 32svh;
+        height: 42svh;
+        min-height: 190px;
+        flex: 0 0 42svh;
     }
 
     .hero-bottom {
-        padding-top: 10px;
-        padding-bottom: max(10px, env(safe-area-inset-bottom));
+        min-height: 0;
+        padding: 12px 18px max(12px, env(safe-area-inset-bottom));
     }
 
     .hero-bottom h1 {
