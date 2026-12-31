@@ -1461,72 +1461,6 @@ a {
 
 
 /* ==================================================
-   CELULAR
-================================================== */
-
-@media (max-width: 480px) {
-
-    .section {
-
-        padding: 80px 20px;
-
-    }
-
-
-    .hero-photo {
-
-        height: 80vh;
-
-        min-height: 450px;
-
-    }
-
-
-    .hero-bottom {
-
-        min-height: 300px;
-
-    }
-
-
-    .countdown-content {
-
-        bottom: 50px;
-
-    }
-
-
-    .countdown {
-
-        gap: 4px;
-
-    }
-
-
-    .time-box span {
-
-        font-size: 2rem;
-
-    }
-
-
-    .time-box small {
-
-        font-size: .42rem;
-
-    }
-
-
-    .rsvp-card {
-
-        padding-left: 20px;
-
-        padding-right: 20px;
-
-    }
-
-}
-/* ==================================================
    FOTOGRAFÍAS DE LA INVITACIÓN
 ================================================== */
 
@@ -1775,22 +1709,41 @@ html.scroll-locked {
     overflow-wrap: anywhere;
 }
 
-/* Portada compacta para que el botón quede visible en teléfonos */
+/* AJUSTES DE PORTADA PARA CELULAR */
 @media (max-width: 480px) {
+
+    .section {
+        padding: 80px 20px;
+    }
+
     .hero {
-        height: 100svh;
+        display: flex;
+        flex-direction: column;
+        height: auto;
         min-height: 100svh;
     }
 
     .hero-photo {
-        height: 40svh;
-        min-height: 180px;
-        flex: 0 0 40svh;
+        width: 100%;
+        height: 85svh;
+        min-height: 500px;
+        flex: 0 0 85svh;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 10%;
     }
 
     .hero-bottom {
-        min-height: 0;
-        flex: 1 1 auto;
+        min-height: 300px;
+        flex: 0 0 auto;
         padding: 16px 18px max(16px, env(safe-area-inset-bottom));
     }
 
@@ -1826,9 +1779,36 @@ html.scroll-locked {
         width: 44px;
         height: 44px;
     }
+
+    .countdown-content {
+        bottom: 50px;
+    }
+
+    .countdown {
+        gap: 4px;
+    }
+
+    .time-box span {
+        font-size: 2rem;
+    }
+
+    .time-box small {
+        font-size: .42rem;
+    }
+
+    .rsvp-card {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .countdown-image {
+        object-position: 65% 180%;
+    }
 }
 
+/* AJUSTE PARA CELULARES EN HORIZONTAL */
 @media (max-width: 768px) and (max-height: 600px) {
+
     .hero-photo {
         height: 32svh;
         min-height: 150px;
@@ -1850,32 +1830,5 @@ html.scroll-locked {
 
     .start-button {
         margin-top: 8px;
-    }
-}
-
-
-/* Ajuste de portada móvil */
-@media (max-width: 480px) {
-    .hero {
-        height: auto;
-        min-height: 100svh;
-    }
-
-    .hero-photo {
-        height: 100svh;
-        min-height: 600px;
-        flex: 0 0 100svh;
-    }
-
-    .hero-bottom {
-        flex: 1 0 auto;
-    }
-
-    .hero-image {
-        object-position: center center;
-    }
-
-    .countdown-image {
-        object-position: 65% 180%;
     }
 }
