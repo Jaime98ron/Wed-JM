@@ -1853,6 +1853,8 @@ html.scroll-locked {
     }
 }
 
+
+/* Ajuste de portada móvil */
 @media (max-width: 480px) {
     .hero {
         height: auto;
@@ -1860,9 +1862,9 @@ html.scroll-locked {
     }
 
     .hero-photo {
-        height: 85svh;
+        height: 65svh;
         min-height: 360px;
-        flex: 0 0 auto;
+        flex: 0 0 65svh;
     }
 
     .hero-bottom {
@@ -1870,7 +1872,7 @@ html.scroll-locked {
     }
 
     .hero-image {
-        object-position: center 100%;
+        object-position: center center;
     }
 
     .countdown-image {
