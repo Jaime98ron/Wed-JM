@@ -1862,7 +1862,7 @@ html.scroll-locked {
     }
 
     .hero-photo {
-        height: 65svh;
+        height: 85svh;
         min-height: 360px;
         flex: 0 0 65svh;
     }
